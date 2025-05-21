@@ -169,4 +169,5 @@
 
 # Диаграмма вариантов использования
 
-![image](https://github.com/user-attachments/assets/ab749d0a-6985-4c0c-9818-21622e2d717c)
+![image](https://github.com/user-attachments/assets/88782910-8db4-47a2-b092-67f82bc68dd4)
+
