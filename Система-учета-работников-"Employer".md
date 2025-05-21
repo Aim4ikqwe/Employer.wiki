@@ -168,3 +168,5 @@
  3.10.1 Стандарты веб-разработки (HTML5, CSS3, HTTP/1.1).
 
 # Диаграмма вариантов использования
+
+![image](https://github.com/user-attachments/assets/ab749d0a-6985-4c0c-9818-21622e2d717c)
