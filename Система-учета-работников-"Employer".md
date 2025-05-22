@@ -171,3 +171,7 @@
 
 ![image](https://github.com/user-attachments/assets/88782910-8db4-47a2-b092-67f82bc68dd4)
 
+# Диаграмма классов
+
+![image](https://github.com/user-attachments/assets/3e112b47-2055-475d-aa02-026f913dff28)
+
