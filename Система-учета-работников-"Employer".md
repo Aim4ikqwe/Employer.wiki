@@ -173,5 +173,5 @@
 
 # Диаграмма классов
 
-![image](https://github.com/user-attachments/assets/3e112b47-2055-475d-aa02-026f913dff28)
+![image](https://github.com/user-attachments/assets/adf50d9c-b12d-4f44-9d09-ba03b5957c3f)
 
