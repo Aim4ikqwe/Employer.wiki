@@ -173,10 +173,10 @@
 
 # Диаграмма классов
 
-![image](https://github.com/user-attachments/assets/702fbfa6-8771-4a86-bf82-cee1932ef558)
+![image](https://github.com/user-attachments/assets/db3c8146-7ea5-49d1-96a2-dcc4a7825f72)
 
 # Диаграмма компонентов
 
-![image](https://github.com/user-attachments/assets/2466febc-eacd-44c7-ba8e-eabb8557ab11)
+![image](https://github.com/user-attachments/assets/f4b37f19-a2d9-4703-9132-5a1df4f6f358)
 
 
