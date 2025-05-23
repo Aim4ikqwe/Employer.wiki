@@ -169,9 +169,14 @@
 
 # Диаграмма вариантов использования
 
-![image](https://github.com/user-attachments/assets/88782910-8db4-47a2-b092-67f82bc68dd4)
+![image](https://github.com/user-attachments/assets/c53542b6-a26c-40bb-b8a9-2ac803c71260)
 
 # Диаграмма классов
 
-![image](https://github.com/user-attachments/assets/adf50d9c-b12d-4f44-9d09-ba03b5957c3f)
+![image](https://github.com/user-attachments/assets/702fbfa6-8771-4a86-bf82-cee1932ef558)
+
+# Диаграмма компонентов
+
+![image](https://github.com/user-attachments/assets/2466febc-eacd-44c7-ba8e-eabb8557ab11)
+
 
