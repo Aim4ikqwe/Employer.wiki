@@ -181,3 +181,4 @@
 
 # Диаграмма последовательностей
 
+![image](https://github.com/user-attachments/assets/1185ff8d-1155-46d3-9137-7d77de7fbde4)
