@@ -179,4 +179,7 @@
 
 ![image](https://github.com/user-attachments/assets/f4b37f19-a2d9-4703-9132-5a1df4f6f358)
 
+# Диаграмма последовательностей
+
+![image](https://github.com/user-attachments/assets/53f15dad-88e5-4ea4-842e-9721b733ca12)
 
