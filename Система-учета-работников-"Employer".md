@@ -199,3 +199,13 @@
 
 Т5: 1-2-3-7-8
 
+![image](https://github.com/user-attachments/assets/6057a785-2ab7-4663-81e9-b5a428b7b12d)
+
+![image](https://github.com/user-attachments/assets/d869c113-5e15-4f88-ba2a-0f5ba6eac460)
+
+![image](https://github.com/user-attachments/assets/a3ce3aa2-1861-4849-b8ff-cd8874c822dd)
+
+![image](https://github.com/user-attachments/assets/61b206e3-c605-4204-8b9f-61f79222dc70)
+
+![image](https://github.com/user-attachments/assets/656d3ea0-a94f-4b4b-9486-97b32ed2c8c0)
+
