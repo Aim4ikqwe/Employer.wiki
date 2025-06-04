@@ -182,3 +182,16 @@
 # Диаграмма последовательностей
 
 ![image](https://github.com/user-attachments/assets/1185ff8d-1155-46d3-9137-7d77de7fbde4)
+
+# Интеграционное тестирование
+
+![image](https://github.com/user-attachments/assets/1721b33d-161c-4bfd-9c18-9056ab1eb7fe)
+
+# Основные тестовые пути
+
+Т1: 1-2-3-7-8
+Т2: 1-2-3-4-8
+Т3: 1-2-3-5-8
+Т4: 1-2-3-6-8
+Т5: 1-2-3-7-8
+
