@@ -173,11 +173,11 @@
 
 # Диаграмма классов
 
-![image](https://github.com/user-attachments/assets/db3c8146-7ea5-49d1-96a2-dcc4a7825f72)
+![image](https://github.com/user-attachments/assets/90c6f629-9a0e-4f67-95a2-6a61cc784a5e)
 
 # Диаграмма компонентов
 
-![image](https://github.com/user-attachments/assets/f4b37f19-a2d9-4703-9132-5a1df4f6f358)
+![image](https://github.com/user-attachments/assets/c6646299-ec0a-4553-8df1-4f0f6f2c57c6)
 
 # Диаграмма последовательностей
 
