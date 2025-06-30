@@ -183,9 +183,28 @@
 
 ![image](https://github.com/user-attachments/assets/1185ff8d-1155-46d3-9137-7d77de7fbde4)
 
+# Модульное тестирование
+
+ID | Описание | Входные данные | Ожидаемый   результат | Полученный   результат
+-- | -- | -- | -- | --
+1 | Проверка модуля   авторизации | {       "login": "admin",       "password": "admin"   } | Переход на основную страницу веб-приложения | Переход на основную страницу веб-приложения
+2 | Проверка модуля   авторизации при несовпадении логина | {       "login": "admin2",       "password": "admin"   } | Сообщение об ошибке: «User not found» | Сообщение об ошибке: «User not found»
+3 | Проверка модуля   авторизации при несовпадении   пароля | {       "login": "admin",       "password":   " admin2   "   } | Сообщение об ошибке: «Incorrect password» | Сообщение об ошибке: «Incorrect password»
+
+![image](https://github.com/user-attachments/assets/5bc7ae75-689a-4496-a0b1-57ce3c60e45b)
+
+![image](https://github.com/user-attachments/assets/d636f4da-a6b9-43e6-b713-308f2d83cd0c)
+
+![image](https://github.com/user-attachments/assets/79517a9c-d968-4d9e-8291-f8c8a5fd1190)
+
 # Интеграционное тестирование
 
 ![image](https://github.com/user-attachments/assets/1721b33d-161c-4bfd-9c18-9056ab1eb7fe)
+
+#Системное тестирование
+Система прошла проверку с использованием встроенных инструментов тестирования.
+
+![image](https://github.com/user-attachments/assets/7293c8f2-4731-492c-bd6a-f2608274f134)
 
 # Основные тестовые пути
 Т1: 1-2-8
