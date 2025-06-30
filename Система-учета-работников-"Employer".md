@@ -243,5 +243,5 @@ T6 | Ввод   данных в форму авторизации:   1)    ma
 
 ![image](https://github.com/user-attachments/assets/656d3ea0-a94f-4b4b-9486-97b32ed2c8c0)
 
-# Руководство оператора
+# Руководство пользователя
 [Руководство пользователя.docx](https://github.com/user-attachments/files/20604467/default.docx)
